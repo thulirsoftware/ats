@@ -1,0 +1,256 @@
+[27-Sep-2025 13:38:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/AtsCandidateRemark.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/AtsCandidateRemark.php on line 8
+[27-Sep-2025 13:38:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/AtsInterviewRound.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/AtsInterviewRound.php on line 8
+[27-Sep-2025 13:38:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/AtsJob.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/AtsJob.php on line 8
+[27-Sep-2025 13:38:37 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/CandidateDetail.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/CandidateDetail.php on line 8
+[27-Sep-2025 13:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/CandidateEducation.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/CandidateEducation.php on line 8
+[27-Sep-2025 13:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/CandidateExperience.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/CandidateExperience.php on line 8
+[27-Sep-2025 13:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/Permission.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/Permission.php on line 7
+[27-Sep-2025 13:38:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/Role.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/Role.php on line 7
+[27-Sep-2025 13:38:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/mmrela/public_html/ats/app/Models/User.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/User.php on line 10
+[27-Sep-2025 13:38:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/AtsCandidateRemark.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/AtsCandidateRemark.php on line 8
+[27-Sep-2025 13:38:42 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/AtsInterviewRound.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/AtsInterviewRound.php on line 8
+[27-Sep-2025 13:38:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/AtsJob.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/AtsJob.php on line 8
+[27-Sep-2025 13:38:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/CandidateDetail.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/CandidateDetail.php on line 8
+[27-Sep-2025 13:38:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/CandidateEducation.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/CandidateEducation.php on line 8
+[27-Sep-2025 13:38:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/CandidateExperience.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/CandidateExperience.php on line 8
+[27-Sep-2025 13:38:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/Permission.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/Permission.php on line 7
+[27-Sep-2025 13:38:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/Role.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/Role.php on line 7
+[27-Sep-2025 13:38:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/mmrela/public_html/ats/app/Models/User.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/User.php on line 10
+[28-Oct-2025 19:12:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/CandidateExperience.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/CandidateExperience.php on line 8
+[28-Oct-2025 19:12:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/AtsCandidateRemark.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/AtsCandidateRemark.php on line 8
+[28-Oct-2025 19:12:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/CandidateDetail.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/CandidateDetail.php on line 8
+[28-Oct-2025 19:12:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/mmrela/public_html/ats/app/Models/User.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/User.php on line 10
+[28-Oct-2025 19:12:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/AtsInterviewRound.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/AtsInterviewRound.php on line 8
+[28-Oct-2025 19:12:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/CandidateEducation.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/CandidateEducation.php on line 8
+[28-Oct-2025 19:12:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/Role.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/Role.php on line 7
+[28-Oct-2025 19:12:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/Permission.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/Permission.php on line 7
+[28-Oct-2025 19:12:50 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/AtsJob.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/AtsJob.php on line 8
+[29-Oct-2025 12:12:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/AtsInterviewRound.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/AtsInterviewRound.php on line 8
+[29-Oct-2025 19:05:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/Role.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/Role.php on line 7
+[29-Oct-2025 19:15:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/Permission.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/Permission.php on line 7
+[29-Oct-2025 19:44:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/AtsJob.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/AtsJob.php on line 8
+[30-Oct-2025 04:39:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/mmrela/public_html/ats/app/Models/User.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/User.php on line 10
+[30-Oct-2025 08:17:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/AtsCandidateRemark.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/AtsCandidateRemark.php on line 8
+[30-Oct-2025 08:19:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/AtsCandidateRemark.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/AtsCandidateRemark.php on line 8
+[30-Oct-2025 08:55:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/CandidateDetail.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/CandidateDetail.php on line 8
+[30-Oct-2025 11:06:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/CandidateEducation.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/CandidateEducation.php on line 8
+[02-Nov-2025 03:23:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/CandidateExperience.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/CandidateExperience.php on line 8
+[05-Nov-2025 08:02:45 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/CandidateEducation.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/CandidateEducation.php on line 8
+[05-Nov-2025 09:38:13 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/AtsInterviewRound.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/AtsInterviewRound.php on line 8
+[05-Nov-2025 09:38:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/mmrela/public_html/ats/app/Models/User.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/User.php on line 10
+[10-Nov-2025 15:43:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/CandidateDetail.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/CandidateDetail.php on line 8
+[10-Nov-2025 15:50:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/Permission.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/Permission.php on line 7
+[11-Nov-2025 18:49:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/AtsJob.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/AtsJob.php on line 8
+[11-Nov-2025 19:05:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/AtsCandidateRemark.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/AtsCandidateRemark.php on line 8
+[12-Nov-2025 14:11:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/AtsCandidateRemark.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/AtsCandidateRemark.php on line 8
+[12-Nov-2025 14:11:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/AtsInterviewRound.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/AtsInterviewRound.php on line 8
+[12-Nov-2025 14:11:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/AtsJob.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/AtsJob.php on line 8
+[12-Nov-2025 14:11:26 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/CandidateDetail.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/CandidateDetail.php on line 8
+[12-Nov-2025 14:11:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/CandidateEducation.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/CandidateEducation.php on line 8
+[12-Nov-2025 14:11:27 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/CandidateExperience.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/CandidateExperience.php on line 8
+[12-Nov-2025 14:11:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/Permission.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/Permission.php on line 7
+[12-Nov-2025 14:11:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/Role.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/Role.php on line 7
+[12-Nov-2025 14:11:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/mmrela/public_html/ats/app/Models/User.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/User.php on line 10
+[12-Nov-2025 14:11:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/AtsCandidateRemark.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/AtsCandidateRemark.php on line 8
+[12-Nov-2025 14:11:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/AtsInterviewRound.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/AtsInterviewRound.php on line 8
+[12-Nov-2025 14:11:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/AtsJob.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/AtsJob.php on line 8
+[12-Nov-2025 14:11:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/CandidateDetail.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/CandidateDetail.php on line 8
+[12-Nov-2025 14:11:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/CandidateEducation.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/CandidateEducation.php on line 8
+[12-Nov-2025 14:11:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/CandidateExperience.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/CandidateExperience.php on line 8
+[12-Nov-2025 14:11:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/Permission.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/Permission.php on line 7
+[12-Nov-2025 14:11:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/Role.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/Role.php on line 7
+[12-Nov-2025 14:11:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Auth\User" not found in /home/mmrela/public_html/ats/app/Models/User.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/User.php on line 10
+[13-Nov-2025 06:29:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/Role.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/Role.php on line 7
+[13-Nov-2025 06:37:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/mmrela/public_html/ats/app/Models/CandidateExperience.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Models/CandidateExperience.php on line 8

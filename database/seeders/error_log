@@ -1,0 +1,72 @@
+[27-Sep-2025 13:38:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/mmrela/public_html/ats/database/seeders/DatabaseSeeder.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/database/seeders/DatabaseSeeder.php on line 9
+[27-Sep-2025 13:38:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/mmrela/public_html/ats/database/seeders/PermissionSeeder.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/database/seeders/PermissionSeeder.php on line 11
+[27-Sep-2025 13:38:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/mmrela/public_html/ats/database/seeders/UserSeeder.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/database/seeders/UserSeeder.php on line 9
+[27-Sep-2025 13:39:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/mmrela/public_html/ats/database/seeders/DatabaseSeeder.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/database/seeders/DatabaseSeeder.php on line 9
+[27-Sep-2025 13:39:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/mmrela/public_html/ats/database/seeders/PermissionSeeder.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/database/seeders/PermissionSeeder.php on line 11
+[27-Sep-2025 13:39:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/mmrela/public_html/ats/database/seeders/UserSeeder.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/database/seeders/UserSeeder.php on line 9
+[28-Oct-2025 19:12:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/mmrela/public_html/ats/database/seeders/PermissionSeeder.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/database/seeders/PermissionSeeder.php on line 11
+[28-Oct-2025 19:12:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/mmrela/public_html/ats/database/seeders/UserSeeder.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/database/seeders/UserSeeder.php on line 9
+[28-Oct-2025 19:12:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/mmrela/public_html/ats/database/seeders/DatabaseSeeder.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/database/seeders/DatabaseSeeder.php on line 9
+[05-Nov-2025 08:05:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/mmrela/public_html/ats/database/seeders/UserSeeder.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/database/seeders/UserSeeder.php on line 9
+[05-Nov-2025 09:36:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/mmrela/public_html/ats/database/seeders/PermissionSeeder.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/database/seeders/PermissionSeeder.php on line 11
+[05-Nov-2025 09:36:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/mmrela/public_html/ats/database/seeders/DatabaseSeeder.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/database/seeders/DatabaseSeeder.php on line 9
+[12-Nov-2025 14:11:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/mmrela/public_html/ats/database/seeders/DatabaseSeeder.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/database/seeders/DatabaseSeeder.php on line 9
+[12-Nov-2025 14:11:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/mmrela/public_html/ats/database/seeders/PermissionSeeder.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/database/seeders/PermissionSeeder.php on line 11
+[12-Nov-2025 14:11:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/mmrela/public_html/ats/database/seeders/UserSeeder.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/database/seeders/UserSeeder.php on line 9
+[12-Nov-2025 14:11:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/mmrela/public_html/ats/database/seeders/DatabaseSeeder.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/database/seeders/DatabaseSeeder.php on line 9
+[12-Nov-2025 14:11:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/mmrela/public_html/ats/database/seeders/PermissionSeeder.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/database/seeders/PermissionSeeder.php on line 11
+[12-Nov-2025 14:11:54 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/mmrela/public_html/ats/database/seeders/UserSeeder.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/database/seeders/UserSeeder.php on line 9

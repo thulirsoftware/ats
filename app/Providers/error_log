@@ -1,0 +1,28 @@
+[27-Sep-2025 13:38:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/mmrela/public_html/ats/app/Providers/AppServiceProvider.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Providers/AppServiceProvider.php on line 7
+[27-Sep-2025 13:38:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/mmrela/public_html/ats/app/Providers/AppServiceProvider.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Providers/AppServiceProvider.php on line 7
+[28-Oct-2025 19:12:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/mmrela/public_html/ats/app/Providers/AppServiceProvider.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Providers/AppServiceProvider.php on line 7
+[29-Oct-2025 11:08:11 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/mmrela/public_html/ats/app/Providers/AppServiceProvider.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Providers/AppServiceProvider.php on line 7
+[06-Nov-2025 04:51:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/mmrela/public_html/ats/app/Providers/AppServiceProvider.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Providers/AppServiceProvider.php on line 7
+[12-Nov-2025 14:11:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/mmrela/public_html/ats/app/Providers/AppServiceProvider.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Providers/AppServiceProvider.php on line 7
+[12-Nov-2025 14:11:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Support\ServiceProvider" not found in /home/mmrela/public_html/ats/app/Providers/AppServiceProvider.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Providers/AppServiceProvider.php on line 7

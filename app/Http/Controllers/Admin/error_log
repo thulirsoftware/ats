@@ -1,0 +1,156 @@
+[27-Sep-2025 13:38:33 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/AddUserController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/AddUserController.php on line 11
+[27-Sep-2025 13:38:33 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/CandidateController.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/CandidateController.php on line 14
+[27-Sep-2025 13:38:34 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/DashboardController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/DashboardController.php on line 10
+[27-Sep-2025 13:38:34 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/InterviewRoundController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/InterviewRoundController.php on line 9
+[27-Sep-2025 13:38:34 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/JobController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/JobController.php on line 9
+[27-Sep-2025 13:38:35 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/RoleController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/RoleController.php on line 11
+[27-Sep-2025 13:38:36 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/AddUserController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/AddUserController.php on line 11
+[27-Sep-2025 13:38:36 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/CandidateController.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/CandidateController.php on line 14
+[27-Sep-2025 13:38:37 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/DashboardController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/DashboardController.php on line 10
+[27-Sep-2025 13:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/InterviewRoundController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/InterviewRoundController.php on line 9
+[27-Sep-2025 13:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/JobController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/JobController.php on line 9
+[27-Sep-2025 13:38:38 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/RoleController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/RoleController.php on line 11
+[28-Oct-2025 19:14:17 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/InterviewRoundController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/InterviewRoundController.php on line 9
+[28-Oct-2025 19:14:17 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/DashboardController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/DashboardController.php on line 10
+[28-Oct-2025 19:14:17 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/JobController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/JobController.php on line 9
+[28-Oct-2025 19:14:17 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/CandidateController.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/CandidateController.php on line 14
+[28-Oct-2025 19:14:17 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/RoleController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/RoleController.php on line 11
+[28-Oct-2025 19:14:17 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/AddUserController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/AddUserController.php on line 11
+[30-Oct-2025 03:59:17 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/InterviewRoundController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/InterviewRoundController.php on line 9
+[30-Oct-2025 15:28:54 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/JobController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/JobController.php on line 9
+[02-Nov-2025 02:18:40 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/InterviewRoundController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/InterviewRoundController.php on line 9
+[06-Nov-2025 22:20:53 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/InterviewRoundController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/InterviewRoundController.php on line 9
+[06-Nov-2025 23:11:55 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/DashboardController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/DashboardController.php on line 10
+[07-Nov-2025 16:57:06 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/JobController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/JobController.php on line 9
+[08-Nov-2025 07:46:31 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/RoleController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/RoleController.php on line 11
+[08-Nov-2025 08:30:02 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/CandidateController.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/CandidateController.php on line 14
+[08-Nov-2025 19:53:49 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/AddUserController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/AddUserController.php on line 11
+[12-Nov-2025 14:11:21 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/AddUserController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/AddUserController.php on line 11
+[12-Nov-2025 14:11:21 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/CandidateController.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/CandidateController.php on line 14
+[12-Nov-2025 14:11:22 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/DashboardController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/DashboardController.php on line 10
+[12-Nov-2025 14:11:22 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/InterviewRoundController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/InterviewRoundController.php on line 9
+[12-Nov-2025 14:11:23 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/JobController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/JobController.php on line 9
+[12-Nov-2025 14:11:23 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/RoleController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/RoleController.php on line 11
+[12-Nov-2025 14:11:23 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/AddUserController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/AddUserController.php on line 11
+[12-Nov-2025 14:11:24 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/CandidateController.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/CandidateController.php on line 14
+[12-Nov-2025 14:11:24 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/DashboardController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/DashboardController.php on line 10
+[12-Nov-2025 14:11:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/InterviewRoundController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/InterviewRoundController.php on line 9
+[12-Nov-2025 14:11:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/JobController.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/JobController.php on line 9
+[12-Nov-2025 14:11:26 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/RoleController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/app/Http/Controllers/Admin/RoleController.php on line 11

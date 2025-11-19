@@ -1,0 +1,28 @@
+[23-Sep-2025 17:12:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/mmrela/public_html/ats/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/bootstrap/app.php on line 7
+[27-Sep-2025 13:38:40 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/mmrela/public_html/ats/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/bootstrap/app.php on line 7
+[27-Sep-2025 13:38:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/mmrela/public_html/ats/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/bootstrap/app.php on line 7
+[28-Oct-2025 19:12:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/mmrela/public_html/ats/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/bootstrap/app.php on line 7
+[02-Nov-2025 17:42:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/mmrela/public_html/ats/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/bootstrap/app.php on line 7
+[12-Nov-2025 14:11:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/mmrela/public_html/ats/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/bootstrap/app.php on line 7
+[12-Nov-2025 14:11:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/mmrela/public_html/ats/bootstrap/app.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/mmrela/public_html/ats/bootstrap/app.php on line 7
